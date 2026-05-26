@@ -1,0 +1,57 @@
+{
+  "name": "@pametan/decide",
+  "version": "0.1.0",
+  "description": "A tiny decision-table and scorecard evaluator with explainable, auditable output. Fixed operators, custom predicates and a safe expression language; first/collect/priority hit policies.",
+  "keywords": [
+    "decision-table",
+    "scorecard",
+    "rules-engine",
+    "decision-engine",
+    "explainable",
+    "audit",
+    "lending",
+    "underwriting",
+    "fintech",
+    "dmn"
+  ],
+  "homepage": "https://github.com/pametan/decide#readme",
+  "bugs": {
+    "url": "https://github.com/pametan/decide/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pametan/decide.git"
+  },
+  "license": "MIT",
+  "author": "Pametan",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./examples": {
+      "types": "./dist/examples.d.ts",
+      "import": "./dist/examples.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "tsx": "^4.22.3",
+    "typescript": "^5.9.3"
+  }
+}
